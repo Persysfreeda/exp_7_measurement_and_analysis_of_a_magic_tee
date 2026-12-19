@@ -67,13 +67,17 @@ A magic tee is normally characterised by two quantities:
 
 ## Observation (Measurement of isolation between E and H arms)
 
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/68297f65-c1c0-405b-b26b-df6ae28863c8" />
+<img width="1280" height="923" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (12)" src="https://github.com/user-attachments/assets/614aef89-7ecb-4e57-b46b-eb513b90c935" />
+
 
 ## Precautions
 
 * Check the connections before switching on the kit.
 * Make all connections properly.
 * Take the observations carefully.
+  
+## Result 
+<img width="1280" height="398" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (13)" src="https://github.com/user-attachments/assets/4f7ae63c-fd47-4707-8ebd-3edc3f6ade68" />
 
 ## Conclusion
 
